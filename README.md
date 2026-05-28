@@ -1,4 +1,4 @@
-# 👋 Hi, I’m Justice Tefera
+# 👋 Hi, I’m Justice
 
 I build practical Python projects that evolve from foundational programming exercises into advanced automation, analytics, and full‑scale data pipeline systems. Each project reflects a deliberate progression — from mastering syntax and structure to implementing real‑world workflows that handle data efficiently and reproducibly. My work emphasizes clean, maintainable code, repeatable processes, and clear documentation that make every project understandable, reusable, and ready for collaboration. Through these projects, I aim to demonstrate professional development practices, analytical thinking, and the ability to design systems that transform raw data into meaningful insights.
 
